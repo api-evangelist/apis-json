@@ -11,6 +11,9 @@ artifacts:
   conventions/apis-json-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/apis-json-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/apis-json-data-model.yml:
     method: derived
     evidence: declared in the artifact
@@ -27,6 +30,12 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   heartbeat/2026-11-02.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-06.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
   json-ld/apis-json-context.jsonld:
@@ -89,7 +98,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -158,6 +167,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/apis-json-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -203,6 +215,9 @@ artifacts:
   spec/apisjson_0.23.txt:
     method: unknown
     evidence: no authorship recorded
+  terms/apis-json-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
   vocabulary/apis-json-vocabulary.yaml:
     method: unknown
     evidence: no authorship recorded
